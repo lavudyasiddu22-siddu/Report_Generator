@@ -55,10 +55,5 @@ npm run dev
 3. Navigate to the **Insights Dashboard** to view your cohort's performance metrics.
 4. Go to the **Reports Generator** and export professional individual student cards or the entire class summary as a clean, light-themed PDF.
 
-## 👨‍💻 Author
 
-**lavudyasiddarth** 
-- GitHub: [@lavudyasiddu22-siddu](https://github.com/lavudyasiddu22-siddu)
-
----
 *Built with ❤️ for modern education.*
