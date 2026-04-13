@@ -1,4 +1,4 @@
-# 📊 AutoReport (Dynamic Student Report Generator)
+# 📊 AutoReport 
 
 AutoReport is a production-grade, subject-agnostic analytics and reporting engine built for modern educators. Transform raw academic CSV data into stunning, high-fidelity PDF report cards instantly.
 
